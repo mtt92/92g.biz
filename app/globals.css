@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-brand-white text-brand-black antialiased;
+  }
+}
+
+@layer utilities {
+  .text-gradient-green {
+    @apply bg-gradient-to-r from-brand-green to-emerald-400 bg-clip-text text-transparent;
+  }
+  
+  .shadow-green {
+    box-shadow: 0 10px 40px rgba(0, 204, 91, 0.15);
+  }
+
+  .border-hover-green {
+    transition: border-color 0.3s ease;
+  }
+  
+  .border-hover-green:hover {
+    border-color: #00cc5b;
+  }
+}
